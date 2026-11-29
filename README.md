@@ -44,3 +44,9 @@ The following Excel skills were utilized for analysis:
 - **🧮 DAX (Data Analysis Expressions)**
 - **🔍 Power Query**
 - **💪 Power Pivot**
+
+  ![2_Project_Analysis_Chart1.png](/0_Resources/Images/2_Project_Analysis_Chart1.png)
+
+  ![2_Project_Analysis_Chart3.png](/0_Resources/Images/2_Project_Analysis_Chart3.png)
+
+  ![2_Project_Analysis_Chart4.png](/0_Resources/Images/2_Project_Analysis_Chart4.png)
