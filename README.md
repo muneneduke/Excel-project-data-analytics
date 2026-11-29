@@ -2,7 +2,7 @@
 My project demonstrating my excel skills 
 
 
-# 1. Excel Salary Dashboard
+# Project 1 Excel Salary Dashboard
 
 ![1_Salary_Dashboard.png](/0_Resources/Images/1_Salary_Dashboard_Final_Dashboard.gif)
 
@@ -21,3 +21,26 @@ The following Excel skills were utilized for analysis:
 - **📉 Charts**
 - **🧮 Formulas and Functions**
 - **❎ Data Validation**
+
+# Project 2 Analysis
+
+## Introduction
+
+I set out to understand what skills top employers request and how to land more pay.
+
+### Questions to Analyze
+
+1. **Do more skills get you better pay?**
+2. **What’s the salary for data jobs in different regions?**
+3. **What are the top skills of data professionals?**
+4. **What’s the pay for the top 10 skills?**
+
+### Excel Skills Used
+
+The following Excel skills were utilized for analysis:
+
+- **📊 Pivot Tables**
+- **📈 Pivot Charts**
+- **🧮 DAX (Data Analysis Expressions)**
+- **🔍 Power Query**
+- **💪 Power Pivot**
